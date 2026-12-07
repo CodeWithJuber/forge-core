@@ -1,0 +1,24 @@
+{
+  "name": "forge-core",
+  "version": "0.1.0",
+  "description": "The forge command line and forgekit's forge-cortex MCP server, fetched from npm on first use, for the forge-* theme plugins whose skills run forge. Claude Code only.",
+  "author": {
+    "name": "CodeWithJuber"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/CodeWithJuber/forge-core",
+  "homepage": "https://github.com/CodeWithJuber/forge-core#readme",
+  "keywords": [
+    "forgekit",
+    "forge",
+    "mcp",
+    "cli",
+    "claude-code"
+  ],
+  "metadata": {
+    "forgekit": {
+      "commit": "ac976a67559bd8fa1df297cd133135462f857c40",
+      "treeHash": "0df229b6da1129d7e3b1c656aa498444e19e3d921f1078373f5c6bfa480a1b71"
+    }
+  }
+}
